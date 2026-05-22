@@ -20,7 +20,7 @@ h2{
 p{
     font-size:18px;
     line-height:1.6;
-}
+    }
 a{
     color:#00d4ff;
     text-decoration: none;
@@ -55,4 +55,86 @@ li:hover{
 }
 .btn:hover{
     background-color: #ff9500;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #0f3460;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  margin-top: 20px;
+}
+.nav-logo{
+    color:#00d4ff;
+    font-size: 24px;
+    font-weight: bold;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  color: #00d4ff;
+}
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size:56px;
+    color:#00d4ff;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    color:#aaaaaa;
+    margin-bottom: 30px;
+}
+section {
+  margin-bottom: 50px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #0f3460;
+}
+
+.about p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #cccccc;
+}
+
+.skills ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.skills li {
+  background-color: #0f3460;
+  color: #00d4ff;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.skills li:hover {
+  background-color: #00d4ff;
+  color: #1a1a2e;
+}
+.footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: 30px;
+  color: #aaaaaa;
+  font-size: 14px;
+  border-top: 1px solid #0f3460;
 }
