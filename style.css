@@ -1,10 +1,18 @@
+
+html{
+    scroll-behavior: smooth;
+}
 body{
     background-color: #1a1a2e;
     color:white ;
-    font-family: Arial, sans-serif; 
+    font-family: 'Inter', sans-serif; 
     max-width:800px;
     margin:0 auto; 
     padding:40px 20px;
+}
+h1, h2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
 }
 h1{
     color: #00d4ff;
@@ -32,6 +40,7 @@ a{
     background-color: #16213e;
     border-radius: 10px;
     padding:40px;
+    animation: slideInRight 0.8s ease-in-out;
 }
 ul, ol{
     line-height: 2;
@@ -65,6 +74,7 @@ li:hover{
   border-radius: 10px;
   margin-bottom: 30px;
   margin-top: 20px;
+  animation: slideInLeft 0.8s ease-in-out;
 }
 .nav-logo{
     color:#00d4ff;
@@ -81,11 +91,7 @@ li:hover{
 .nav-links a:hover {
   color: #00d4ff;
 }
-.hero{
-    text-align:center;
-    padding:80px 20px;
-    margin-bottom: 30px;
-}
+
 
 .hero h1 {
     font-size:56px;
@@ -137,4 +143,51 @@ section {
   color: #aaaaaa;
   font-size: 14px;
   border-top: 1px solid #0f3460;
+}
+/* ================================
+   ANIMATIONS
+================================ */
+/* Hero animation */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  margin-bottom: 30px;
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  0%{
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  50%{
+    opacity: 0.5;
+    transform: translateY(15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+}
+@keyframes slideInLeft{
+    0%{
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(0);
+    } 
+}
+@keyframes slideInRight{
+    0%{
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(0);
+    }
+    
 }
