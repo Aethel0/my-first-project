@@ -64,6 +64,7 @@ li:hover{
 }
 .btn:hover{
     background-color: #ff9500;
+    color: #ffffff;
 }
 .navbar {
   display: flex;
@@ -220,7 +221,7 @@ section {
 }
 
 .project-card:hover{
-    transform: translate Y(-5px);
+    transform: translateY(-5px);
 }
 .project-card h3{
     color: #00d4ff;
@@ -238,4 +239,68 @@ section {
   padding: 4px 12px;
   border-radius: 20px;
   font-size: 12px;
+}
+/* ================================
+   RESPONSIVE DESIGN — MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .nav-links a {
+    margin-left: 8px;
+    font-size: 11px;
+  }
+
+  .nav-logo {
+    font-size: 18px;
+  }
+
+  /* Hero fixes */
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 16px;
+    max-width: 285px;
+    margin: 0 auto;
+  }
+
+  .hero {
+    padding: 40px 20px;
+  }
+.skills ul {
+  gap: 10px;
+  max-width: 320px ;
+}
+
+.skills li {
+  padding: 3px 10px;
+  font-size: 12px;
+}
+.projects-grid{
+    margin: 0 auto;
+    
+}
+.container {
+  padding: 25px;
+}
+p{
+    font-size: 15px;
+}
+h2{
+    font-size: 20px;
+}
+.btn{
+    padding: 10px 20px;
+    font-size: 14px;
+    display: block;
+    text-align: center;
+    width: fit-content;
+    margin: 10px auto 0;
+}
 }
